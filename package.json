@@ -1,0 +1,35 @@
+{
+  "name": "albuom-web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc -b"
+  },
+  "dependencies": {
+    "firebase": "^12.8.0",
+    "gsap": "^3.14.2",
+    "pinia": "^3.0.4",
+    "pinia-plugin-persistedstate": "^4.7.1",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.27",
+    "vue-advanced-cropper": "^2.8.9",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/node": "^25.0.10",
+    "@types/qrcode": "^1.5.6",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "prettier": "^3.8.1",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-static-copy": "^3.2.0",
+    "vite-plugin-vue-inspector": "^5.3.2",
+    "vue-tsc": "^3.2.4"
+  }
+}
